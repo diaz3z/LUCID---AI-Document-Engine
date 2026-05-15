@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0a0a;
+  --color-foreground: #a1a1aa;
+  --color-surface: #111111;
+  --color-border: #222222;
+  --color-accent: #8b5cf6; /* purple */
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+@keyframes lucid-progress {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+.animate-lucid-progress {
+  animation: lucid-progress 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}

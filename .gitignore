@@ -54,3 +54,5 @@ Thumbs.db
 dist/
 build/
 coverage/
+
+frontend/.git-backup-local/
